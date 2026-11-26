@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+newenv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Dataset
+dataset/
+aclImdb/
+aclImdb.tar.gz
+
+# Trained BERT model (large files)
+bert_sentiment_model/
+bert_sentiment_model.zip
+*.safetensors
+pytorch_model.bin
+
+# Generated temporary files
+.DS_Store
+Thumbs.db
